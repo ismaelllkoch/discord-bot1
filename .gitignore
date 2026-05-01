@@ -1,0 +1,41 @@
+# Secrets
+.env
+
+# Sensible Daten (werden lokal generiert)
+data/tokens.json
+data/pending_states.json
+data/user_balances.json
+data/panel_orders.json
+data/panel_history.json
+data/warns.json
+data/giveaways.json
+data/socials_cooldown.json
+data/bundles.json
+data/config.json
+
+# Root-level JSON (alte Dateireste)
+*.json
+!data/banned_en.txt
+!data/banned_de.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+scratch/
