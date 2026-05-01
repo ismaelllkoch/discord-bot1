@@ -91,3 +91,4 @@ python bot.py
 └── data/               # JSON-Daten (werden lokal generiert)
 ```
 # discord-bot
+# discord-bot
