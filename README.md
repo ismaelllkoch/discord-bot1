@@ -90,3 +90,4 @@ python bot.py
 ├── static/             # verify.html
 └── data/               # JSON-Daten (werden lokal generiert)
 ```
+# discord-bot
